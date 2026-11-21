@@ -15,8 +15,14 @@
 <meta property="og:type" content="book">
 <meta property="og:site_name" content="Social Science Theory">
 
-<!-- Highwire Press tags read by Google Scholar and reference managers. -->
-<meta name="citation_title" content="Social Science Theory: A Field Guide to the Theories, Effects, and Frameworks Behind Research and Business">
+<!-- Highwire Press tags read by Google Scholar and reference managers (growth
+     experiment E10), from the book's entry in research-methods-mcp/sources.yml.
+     citation_title is single-quoted on purpose: bookdown (prepend_chapter_title)
+     rewrites every content="Social Science Theory..." in the head to start with
+     the chapter title, and Scholar wants the book's title on every page.
+     citation_pdf_url: the PDF edition is committed in pdf/ and copied to the site
+     root by the build. -->
+<meta name="citation_title" content='Social Science Theory: A Field Guide to the Theories, Effects, and Frameworks Behind Research and Business'>
 <meta name="citation_author" content="Nguyen, Mike">
 <meta name="citation_author_orcid" content="0000-0002-3432-8595">
 <meta name="citation_publication_date" content="2026">
