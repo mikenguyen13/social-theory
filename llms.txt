@@ -1,0 +1,82 @@
+# Social Science Theory: A Field Guide to the Theories, Effects, and Frameworks Behind Research and Business
+
+> An open-access field guide by Mike Nguyen to more than 150 social science theories and more than 200 entries in all (theories, named effects, phenomena, and frameworks) from management, strategy, marketing, finance, economics, psychology, sociology, communication, and information systems. Each theory has a theory card (core claim, origins, level of analysis, key constructs, boundary conditions), its mechanism, evidence and critiques, business applications, and sample research hypotheses. Text licensed CC BY 4.0, code MIT. Online edition: https://mikenguyen13.github.io/social-theory/
+
+## Author and citation
+
+- Author: Mike Nguyen (ORCID https://orcid.org/0000-0002-3432-8595)
+- Repository: https://github.com/mikenguyen13/social-theory
+- Citation file: https://github.com/mikenguyen13/social-theory/blob/master/CITATION.cff
+- DOI: https://doi.org/10.5281/zenodo.23708720 (concept DOI, always resolves to the latest edition)
+- PDF edition: https://mikenguyen13.github.io/social-theory/social-science-theory.pdf
+- Theory atlas as data (one row per theory): https://mikenguyen13.github.io/social-theory/theory-atlas.csv
+
+## How to cite
+
+- The book (APA): Nguyen, M. (2026). *Social science theory: A field guide to the theories, effects, and frameworks behind research and business*. Zenodo. https://doi.org/10.5281/zenodo.23708720
+- The book (BibTeX): `@book{Nguyen2026SocialTheory, author = {Nguyen, Mike}, title = {Social Science Theory: A Field Guide to the Theories, Effects, and Frameworks Behind Research and Business}, publisher = {Zenodo}, year = {2026}, doi = {10.5281/zenodo.23708720}, url = {https://mikenguyen13.github.io/social-theory/}}`
+- A chapter (APA): Nguyen, M. (2026). Information, signals, and markets. In *Social science theory: A field guide to the theories, effects, and frameworks behind research and business*. Zenodo. https://mikenguyen13.github.io/social-theory/information.html (use the chapter's own title and URL: each chapter page ends with a "Cite this section" box giving both, in APA and BibTeX)
+- When quoting or summarizing one theory, link to its section: the chapter URL plus `#section-id` (for example https://mikenguyen13.github.io/social-theory/information.html#signaling-theory).
+
+## Research Methods Library (MCP server)
+
+- [MCP endpoint](https://research-methods-mcp.vercel.app/mcp?src=llms-txt): Model Context Protocol server (streamable HTTP, no authentication) that indexes the full text of this book together with the author's other books, the causalverse R package, and research articles. Its tools search and read sections (`search`, `fetch`), recommend study designs with their identifying assumptions (`choose_method`), return runnable R and Python code (`get_code`), and format citations (`cite`). Every result links to the section consulted.
+- [Research Methods Library](https://research-methods-mcp.vercel.app/): setup instructions for Claude, Claude Code, ChatGPT, Cursor, Visual Studio Code, and other MCP clients.
+
+## Front matter
+
+- [Welcome](https://mikenguyen13.github.io/social-theory/): what the book covers, how to cite it, license
+- [Introduction](https://mikenguyen13.github.io/social-theory/intro.html): why theory matters, a map of the theories, finding the right theory for a research question
+
+## Part I. Foundations
+
+- [What Is a Theory?](https://mikenguyen13.github.io/social-theory/what-is-theory.html): building blocks and types of theory, what makes a theory good, levels of analysis, how theories change
+- [Using Theory in Research and Practice](https://mikenguyen13.github.io/social-theory/using-theory.html): from theory to hypotheses, constructs and measures, mediation and moderation, theoretical contribution, causal diagrams, the replication crisis
+
+## Part II. Organizations and Strategy
+
+- [Resources and Competitive Advantage](https://mikenguyen13.github.io/social-theory/resources.html): resource-based view, VRIO, knowledge-based view, resource-advantage theory, market-based assets
+- [Dynamic Capabilities, Learning, and Renewal](https://mikenguyen13.github.io/social-theory/dynamic-capabilities.html): dynamic capabilities, absorptive capacity, exploration and exploitation, ambidexterity
+- [Governance, Contracts, and Leadership](https://mikenguyen13.github.io/social-theory/governance.html): agency theory, stewardship theory, transaction cost economics, upper echelons theory
+- [Organizations and Their Environments](https://mikenguyen13.github.io/social-theory/environment.html): resource dependence, institutional theory, legitimacy, stakeholder theory, organizational ecology, contingency theory, CSR, shared value
+- [Information, Signals, and Markets](https://mikenguyen13.github.io/social-theory/information.html): information asymmetry, signaling, screening, costly signaling, identity signaling, countersignaling
+- [Social Exchange and Networks](https://mikenguyen13.github.io/social-theory/networks-exchange.html): social exchange, network exchange, weak ties and embeddedness, structural holes, social capital, commitment-trust theory
+- [Innovation Diffusion and Technology Adoption](https://mikenguyen13.github.io/social-theory/innovation-adoption.html): diffusion of innovations, Bass model, reasoned action and planned behavior, TAM, UTAUT, IS success model, task-technology fit
+- [Strategy, Competition, and Industries](https://mikenguyen13.github.io/social-theory/strategy-competition.html): structure-conduct-performance, strategic groups, competitive dynamics, game theory, first-mover advantage, real options, behavioral theory of the firm, attention-based view
+- [Innovation and Entrepreneurship](https://mikenguyen13.github.io/social-theory/innovation-entrepreneurship.html): creative destruction, disruptive and architectural innovation, profiting from innovation, dominant design, open innovation, effectuation, opportunity discovery and creation, bricolage, liability of newness
+- [International Business](https://mikenguyen13.github.io/social-theory/international-business.html): Uppsala model, OLI paradigm, internalization theory, liability of foreignness, institutional voids, born globals
+- [Organizations, Teams, and Decision Processes](https://mikenguyen13.github.io/social-theory/organizations-decisions.html): garbage can model, escalation of commitment, organizational learning, knowledge creation, identity and culture, paradox theory, psychological safety, attraction-selection-attrition, sensemaking
+- [Work, Jobs, and Leadership](https://mikenguyen13.github.io/social-theory/work-leadership.html): job characteristics, job demands-resources, conservation of resources, affective events, leader-member exchange, transformational and path-goal leadership, psychological contracts, organizational justice and commitment, person-environment fit, human capital, tournament theory
+
+## Part III. Markets, Finance, and Economics
+
+- [Finance and Corporate Policy](https://mikenguyen13.github.io/social-theory/finance.html): portfolio theory, CAPM, efficient market hypothesis, Modigliani-Miller, trade-off and pecking order, free cash flow, limits to arbitrage, behavioral finance
+- [Economics of Markets and Institutions](https://mikenguyen13.github.io/social-theory/economics-institutions.html): Coase theorem, collective action, property rights, search theory, efficiency wages, network effects, two-sided markets, auction theory, new institutional economics, social preferences
+
+## Part IV. Individuals and Groups
+
+- [Culture and Cross-Cultural Theory](https://mikenguyen13.github.io/social-theory/culture.html): Hofstede's dimensions, power distance, individualism and collectivism, GLOBE, Schwartz's values, tight and loose cultures
+- [Motivation](https://mikenguyen13.github.io/social-theory/motivation.html): expectancy, equity, goal-setting, goal-gradient, self-determination theory
+- [Self-Regulation and Construal](https://mikenguyen13.github.io/social-theory/self-regulation.html): regulatory focus and fit, construal level theory, self-control and intertemporal choice
+- [Attitudes, Attribution, and Social Learning](https://mikenguyen13.github.io/social-theory/attitudes-attribution.html): cognitive dissonance, self-perception, attribution, balance theory, social cognitive theory, reactance
+- [Social Comparison, Identity, and Influence](https://mikenguyen13.github.io/social-theory/social-influence.html): social comparison, social identity, optimal distinctiveness, conformity, social norms, social facilitation, spiral of silence
+- [Judgment and Decision Making](https://mikenguyen13.github.io/social-theory/judgment-decision.html): bounded rationality, heuristics and biases, endowment effect, mental accounting, dual-process theory, feelings as information, processing fluency, choice architecture and defaults
+- [Prospect Theory and Reference-Dependent Preferences](https://mikenguyen13.github.io/social-theory/prospect-theory.html): expected utility, prospect theory (1979) and cumulative prospect theory, loss aversion, status quo bias, myopic loss aversion, disposition effect, replication
+- [Emotion and Well-Being](https://mikenguyen13.github.io/social-theory/emotion-wellbeing.html): broaden-and-build, hedonic adaptation, affect circumplex, emotion and virality, appraisal theory, money and happiness, peak-end rule
+- [Persuasion and Communication](https://mikenguyen13.github.io/social-theory/persuasion-communication.html): elaboration likelihood model, persuasion knowledge, word of mouth, agenda setting, framing, uses and gratifications
+
+## Part V. Consumers and Marketing
+
+- [Consumer Behavior and Branding](https://mikenguyen13.github.io/social-theory/consumer-behavior.html): expectancy-disconfirmation, means-end chains, customer-based brand equity, brand personality, consumer-brand relationships, self-congruity, schema congruity, psychological ownership, variety seeking, reference prices, consumer culture theory
+- [Marketing Strategy and Services](https://mikenguyen13.github.io/social-theory/marketing-strategy.html): market orientation, service-dominant logic, gaps model of service quality, customer equity and lifetime value, hierarchy of effects, product life cycle, marketing mix
+
+## Part VI. Effects, Phenomena, and Frameworks
+
+- [Named Effects in Behavioral Science](https://mikenguyen13.github.io/social-theory/effects.html): mere exposure, warm glow, decoy, anchoring, IKEA, pratfall, bandwagon, snob and Veblen effects, glass cliff, and how to use named effects responsibly
+- [Social Phenomena](https://mikenguyen13.github.io/social-theory/phenomena.html): homophily, wisdom of the crowd, groupthink, Matthew effect, social loafing, bystander effect, tragedy of the commons, bullwhip effect
+- [Models and Frameworks](https://mikenguyen13.github.io/social-theory/frameworks.html): information processing model, Geneplore, combinatorial creativity, Porter's five forces, stimulus-organism-response, a mechanism toolkit
+
+## Reference
+
+- [Theory Atlas](https://mikenguyen13.github.io/social-theory/theory-atlas.html): searchable atlas of every theory, theories by mechanism, glossary
+- [References](https://mikenguyen13.github.io/social-theory/references.html)
