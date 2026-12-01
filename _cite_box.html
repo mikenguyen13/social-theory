@@ -1,0 +1,35 @@
+<!-- E7 (growth experiments): "Cite this section", after the body of every page,
+     before the E3 box. As written here it cites the book (the home page and
+     References keep this). tools/page_extras.R, run after the render and
+     postprocess_html.R, rewrites it on each chapter page with that chapter's title
+     and URL in APA and BibTeX, and puts the E9 "Related in other books" list in
+     the slot below. Citation data: the social_theory entry in
+     research-methods-mcp/sources.yml (same as CITATION.cff). -->
+<style>
+.rm-related{margin:2.5rem 0 1rem;font-size:.9rem}
+.rm-related p{margin:0 0 .35rem}
+.rm-related ul{margin:0;padding-left:1.2rem}
+.rm-cite-box{margin:1.5rem 0 1rem;padding:.6rem 1rem;border:1px solid var(--st-rule,#e6e5e1);border-radius:6px;font-size:.88rem;line-height:1.45}
+.rm-cite-box summary{cursor:pointer;font-weight:600}
+.rm-cite-box p{margin:.5rem 0 .3rem}
+.rm-cite-box pre{font-size:.78rem;white-space:pre-wrap;word-break:break-all;margin:0;padding:.5rem;background:rgba(0,0,0,.03)}
+</style>
+<!--rm-related-->
+<aside class="rm-cite-box" aria-label="Cite this section" data-nosnippet>
+<!--rm-cite-start-->
+<details>
+<summary>Cite this book</summary>
+<p><strong>APA</strong></p>
+<p class="rm-cite-apa">Nguyen, M. (2026). <em>Social science theory: A field guide to the theories, effects, and frameworks behind research and business</em>. Zenodo. https://doi.org/10.5281/zenodo.23708720</p>
+<p><strong>BibTeX</strong></p>
+<pre class="rm-cite-bibtex">@book{Nguyen2026SocialTheory,
+  author    = {Nguyen, Mike},
+  title     = {Social Science Theory: A Field Guide to the Theories, Effects, and Frameworks Behind Research and Business},
+  publisher = {Zenodo},
+  year      = {2026},
+  doi       = {10.5281/zenodo.23708720},
+  url       = {https://mikenguyen13.github.io/social-theory/}
+}</pre>
+</details>
+<!--rm-cite-end-->
+</aside>
