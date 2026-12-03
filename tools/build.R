@@ -22,6 +22,7 @@ bookdown::render_book("index.Rmd", "bookdown::bs4_book", quiet = TRUE)
 dir.create("docs/images", showWarnings = FALSE, recursive = TRUE)
 file.copy(c("images/social-card.png", "images/cover.png", "images/apple-touch-icon.png"),
           "docs/images", overwrite = TRUE)
+file.copy(c("favicon.ico", "favicon.svg"), "docs", overwrite = TRUE)
 file.copy("data/theory-atlas.csv", "docs/theory-atlas.csv", overwrite = TRUE)
 file.copy("llms.txt", "docs/llms.txt", overwrite = TRUE)   # E7: book map for AI assistants
 if (file.exists("pdf/social-science-theory.pdf"))

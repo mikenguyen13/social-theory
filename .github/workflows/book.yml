@@ -70,6 +70,7 @@ jobs:
         run: |
           mkdir -p docs/images
           cp images/social-card.png images/cover.png images/apple-touch-icon.png docs/images/
+          cp favicon.ico favicon.svg docs/
           cp data/theory-atlas.csv docs/theory-atlas.csv
           cp llms.txt docs/llms.txt
           if [ -f pdf/social-science-theory.pdf ]; then cp pdf/social-science-theory.pdf docs/; fi
