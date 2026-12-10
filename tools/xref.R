@@ -87,6 +87,7 @@ extra <- tibble::tribble(
   "bullwhip effect", "bullwhip-effect", "shared value", "shared-value", "Hofstede", "hofstede",
   "information asymmetry", "information-asymmetry", "adverse selection", "information-asymmetry",
   "screening", "screening-theory", "costly signaling", "costly-signaling", "countersignaling", "countersignaling",
+  "cheap talk", "cheap-talk", "statistical discrimination", "statistical-discrimination",
   "identity signaling", "identity-signaling", "commitment-trust theory", "commitment-trust-theory",
   "social capital", "social-capital", "heuristics and biases", "heuristics-biases", "choice architecture", "choice-architecture",
   "feelings-as-information", "feelings-as-information-theory", "broaden-and-build", "broaden-and-build-theory",

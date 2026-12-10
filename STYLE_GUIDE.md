@@ -151,7 +151,7 @@ Use `::: {.try-it}` for short exercises and `::: {.definition}` for formal defin
 | 5 Dynamic capabilities | `dynamic-capabilities` | `dynamic-capabilities-framework`, `absorptive-capacity`, `exploration-exploitation`, `ambidexterity` |
 | 6 Governance | `governance` | `agency-theory`, `stewardship-theory`, `transaction-cost-economics`, `upper-echelons-theory` |
 | 7 Environment | `environment` | `resource-dependence-theory`, `institutional-theory`, `legitimacy`, `stakeholder-theory`, `organizational-ecology`, `contingency-theory`, `csr-pyramid`, `shared-value` |
-| 8 Information | `information` | `information-asymmetry`, `signaling-theory`, `screening-theory`, `costly-signaling`, `identity-signaling`, `countersignaling` |
+| 8 Information | `information` | `information-asymmetry`, `signaling-theory`, `screening-theory`, `costly-signaling`, `identity-signaling`, `countersignaling`, `cheap-talk`, `statistical-discrimination` |
 | 9 Networks & exchange | `networks-exchange` | `social-exchange-theory`, `network-exchange-theory`, `weak-ties`, `structural-holes`, `social-capital`, `commitment-trust-theory` |
 | 10 Innovation & adoption | `innovation-adoption` | `diffusion-of-innovations`, `bass-model`, `theory-of-planned-behavior`, `technology-acceptance-model`, `utaut`, `is-success-model`, `task-technology-fit` |
 | 11 Strategy & competition | `strategy-competition` | `structure-conduct-performance`, `strategic-groups`, `competitive-dynamics`, `game-theory`, `first-mover-advantage`, `real-options-theory`, `behavioral-theory-of-the-firm`, `attention-based-view` |

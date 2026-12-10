@@ -13,6 +13,9 @@ organizations, and people cope with **[information asymmetry](#information-asymm
 problem itself (Akerlof's "lemons"), then develop **[signaling theory](#signaling-theory)**, its mirror
 image **[screening theory](#screening-theory)**, the biology-inspired idea of **[costly signaling](#costly-signaling)**, and
 two consumer-behaviour extensions: **[identity signaling](#identity-signaling)** and **[countersignaling](#countersignaling)**.
+We close with **[cheap talk](#cheap-talk)**, which asks what costless messages can
+convey, and **[statistical discrimination](#statistical-discrimination)**, which
+describes how receivers judge individuals when signals carry little information.
 Together they form one of the most widely used theoretical toolkits in
 management, marketing, finance, and economics (Table \@ref(tab:tab-sig-glance)).
 
@@ -24,7 +27,9 @@ tibble::tribble(
   "Screening theory", "How can the uninformed party induce disclosure?", "Dyad / market", "Rothschild & Stiglitz (1976)",
   "Costly signaling", "Why must honest signals be expensive to fake?", "Individual / population", "Zahavi (1975)",
   "Identity signaling", "Why do consumers converge or diverge in their choices?", "Individual / group", "Berger & Heath (2007)",
-  "Countersignaling", "Why do the highest types sometimes refuse to signal?", "Individual / market", "Feltovich et al. (2002)"
+  "Countersignaling", "Why do the highest types sometimes refuse to signal?", "Individual / market", "Feltovich et al. (2002)",
+  "Cheap talk", "What can costless, unverifiable messages convey?", "Dyad / market", "Crawford & Sobel (1982)",
+  "Statistical discrimination", "How are individuals judged when their signals are noisy?", "Dyad / market", "Phelps (1972)"
 ) |>
   book_table(caption = "Chapter at a glance: theories of information and signals.")
 ```
@@ -554,6 +559,318 @@ ggplot(tiers, aes(tier, prominence, group = 1)) +
        caption = "Stylised pattern consistent with Han, Nunes, & Dreze (2010) and Feltovich et al. (2002). Not empirical data.")
 ```
 
+## Cheap Talk {#cheap-talk}
+
+::: {.theory-card}
+**Core claim.** A message that costs nothing to send and cannot be verified can
+still carry information, but only as much as the sender's and receiver's
+interests are aligned. When interests conflict sharply, every type sends the same
+message and the receiver rationally ignores it.
+
+**Origins.** Game theory and information economics. @crawford1982 gave the
+canonical model, @farrell1987 showed how costless announcements help firms
+coordinate, and @farrell1996 review the field.
+
+**Level of analysis.** Dyad and market (adviser-client, applicant-employer,
+analyst-investor, manager-board).
+
+**Key constructs.** Costless message, unverifiable claim, conflict of interest
+(sender bias), babbling equilibrium, partition (coarse) equilibrium, verifiable
+disclosure, lying costs.
+
+**Boundary conditions.** Messages are free to send and cannot be checked before
+the receiver acts, and the sender cares about the receiver's action. If claims are
+verifiable or false claims are penalised, the logic shifts toward disclosure or
+[costly signaling](#costly-signaling).
+
+**Related theories.** [Signaling](#signaling-theory), [Costly signaling](#costly-signaling),
+[Statistical discrimination](#statistical-discrimination), [Game theory](#game-theory) (Section \@ref(game-theory)),
+[Persuasion knowledge model](#persuasion-knowledge-model) (Section \@ref(persuasion-knowledge-model)).
+:::
+
+### Core logic
+
+Signaling theory explains how a costly action can reveal hidden quality. Cheap
+talk asks the opposite question: what can words alone accomplish when saying
+them costs nothing? In the model of @crawford1982, a better-informed sender
+observes the state of the world and sends a message. A receiver then takes an
+action that affects both of them. The sender prefers an action that is
+systematically higher (or lower) than the one the receiver would choose with full
+information, and this gap is the sender's **bias**.
+
+Three results follow. First, a **babbling equilibrium** always exists: if the
+receiver expects messages to be meaningless, the sender has no reason to make
+them meaningful, and the expectation confirms itself. Second, informative
+equilibria are **coarse**. The sender can credibly say which broad range the
+state falls into, but not its exact value. Third, the number of ranges the
+receiver can tell apart falls as the bias rises, and with a large enough conflict
+of interest only babbling remains.
+
+- **P1 (Alignment).** The informativeness of costless messages decreases as the
+  sender's and receiver's preferences diverge [@crawford1982].
+- **P2 (Babbling).** A message that every type would send regardless of its
+  information carries no information, however clear or polished it is.
+- **P3 (Verifiability).** When claims can be checked, silence becomes informative.
+  Receivers assume the worst about what is withheld, so senders disclose, and
+  the market can **unravel** toward full disclosure [@grossman1981; @milgrom1981].
+- **P4 (Lying costs).** If false statements carry a cost, through penalties,
+  reputation, or moral discomfort, messages regain some credibility [@kartik2009].
+- **P5 (Comparative statements).** A biased sender can still communicate credibly
+  about how options compare across several dimensions, even when claims about
+  any single dimension would not be believed [@chakraborty2010].
+
+Table \@ref(tab:tab-sig-cheaptalk) contrasts cheap talk with the other routes by
+which hidden information reaches a receiver.
+
+```{r tab-sig-cheaptalk}
+tibble::tribble(
+  ~Feature, ~`Cheap talk`, ~`Costly signal`, ~`Verifiable disclosure`,
+  "Cost of sending", "Zero", "Higher for low types", "Low, but claims can be checked",
+  "Why the receiver believes it", "Interests are aligned", "Low types cannot afford to imitate", "False claims are detected",
+  "When it fails", "Strong conflict of interest", "Imitation becomes cheap", "Verification is too costly",
+  "Key source", "Crawford & Sobel (1982)", "Spence (1973)", "Grossman (1981), Milgrom (1981)",
+  "Business example", "Analyst recommendation, cover letter claims", "Warranty, degree", "Audited accounts, lab-tested labels"
+) |>
+  book_table(caption = "Cheap talk, costly signals, and verifiable disclosure.")
+```
+
+### Applications in business
+
+::: {.business-case}
+**Generative AI and the written job application.** A cover letter carries two
+kinds of information. Its claims ("I am detail-oriented") are cheap talk: every
+applicant wants the job, so every applicant makes them, and employers have long
+discounted them. Its craft, the care with which the writing is fitted to the
+specific job, used to work as a costly signal, because producing a fluent,
+tailored letter took time and skill that differed across applicants. Large
+language models remove that difference in cost. @galdin2025 study job
+applications on an online freelance platform and find that employers used to pay
+more to workers whose applications were tailored to the posting, a relationship
+that disappeared once LLM writing tools were available. Their structural
+counterfactual, in which written applications carry no signal, implies a less
+meritocratic market: high-ability workers are hired less often and low-ability
+workers more often. In the terms of this chapter, a costly signal became cheap
+talk and the market moved toward pooling. Figure \@ref(fig:fig-sig-ai-cheaptalk)
+traces the chain, which ends in the [statistical discrimination](#statistical-discrimination)
+discussed next.
+:::
+
+```{r fig-sig-ai-cheaptalk, fig.cap = "How a fall in the cost of writing turns a costly signal into cheap talk. When every type can produce the same polished text, the equilibrium pools, and receivers fall back on priors and observable traits or invest in their own screens."}
+mechanism_diagram(sprintf('
+  T  [label = "Writing tool lowers\\nthe cost of fluent,\\ntailored text", %s]
+  C  [label = "Cost no longer differs\\nby ability\\n(single crossing fails)", %s]
+  P  [label = "Pooling: all types send\\nthe same message", %s]
+  R1 [label = "Receiver relies on priors\\nand group traits", %s]
+  R2 [label = "Receiver shifts to screens\\n(tests, interviews, referrals)", %s]
+  V  [label = "Verifiability\\nof claims", %s]
+  T -> C -> P
+  P -> R1
+  P -> R2
+  V -> P [style = dashed]
+', node_construct, node_mechanism, node_mechanism, node_outcome, node_outcome, node_moderator))
+```
+
+::: {.debate}
+**Is all talk cheap?** Laboratory evidence shows that many people tell the truth
+even when lying is free and profitable, and that the willingness to lie falls as
+the harm to the other party rises [@gneezy2005]. Such lying aversion is one
+foundation for the lying costs in @kartik2009, and it helps explain why cheap
+talk is often more informative in practice than the babbling equilibrium
+suggests. An open question is whether those costs survive when a machine drafts
+the text: an applicant who would not write a false claim may still send one an
+assistant wrote.
+:::
+
+::: {.pitfall}
+**Calling a costless message a signal.** A statement that every type would make,
+at no cost, is not a signal in the sense of [signaling theory](#signaling-theory),
+however persuasive it sounds. Before treating a disclosure, mission statement, or
+product claim as informative, ask what it would cost a low-quality sender to make
+the same claim and whether anyone can check it.
+:::
+
+## Statistical Discrimination {#statistical-discrimination}
+
+::: {.theory-card}
+**Core claim.** When individual quality is hard to observe, a decision-maker
+combines whatever noisy individual information exists with the average of the
+group the individual appears to belong to. The noisier the individual
+information, the more the group average decides the outcome.
+
+**Origins.** Labour economics. @phelps1972 and @arrow1973, developed for labour
+markets by @aigner1977, in contrast to the taste-based account of @becker1957.
+Surveyed by @fang2011.
+
+**Level of analysis.** Dyad and market (employer-applicant, lender-borrower,
+insurer-insured, platform-seller).
+
+**Key constructs.** Group prior (base rate), individual signal, signal
+reliability, shrinkage, employer learning, self-fulfilling stereotypes,
+taste-based versus belief-based discrimination.
+
+**Boundary conditions.** Individual quality is costly to observe, the
+decision-maker believes (correctly or not) that group membership predicts it, and
+the decision-maker can condition on group membership or on correlated traits.
+Where reliable individual information is available, the role of the group prior
+shrinks.
+
+**Related theories.** [Information asymmetry](#information-asymmetry),
+[Screening](#screening-theory), [Cheap talk](#cheap-talk),
+[Human capital theory](#human-capital-theory) (Section \@ref(human-capital-theory)),
+[Heuristics and biases](#heuristics-biases) (Section \@ref(heuristics-biases)).
+:::
+
+### Core logic
+
+@becker1957 explained discrimination as a taste: employers who dislike a group
+act as if hiring its members carried an extra cost. @phelps1972 offered an
+explanation that requires no animus at all. Suppose an employer wants to predict
+a worker's productivity $a$ but sees only a noisy signal $s = a + \varepsilon$,
+such as a test score, an interview, or a written application. If productivity in
+the worker's group is believed to be normally distributed around a mean $\mu_g$,
+and the noise is normal and independent of productivity, the best prediction is
+a weighted average:
+
+$$
+\mathbb{E}[a \mid s, g] = (1 - \gamma)\,\mu_g + \gamma\, s, \qquad
+\gamma = \frac{\sigma_a^2}{\sigma_a^2 + \sigma_\varepsilon^2}.
+$$
+
+The weight $\gamma$ is the **reliability** of the signal. A precise signal
+($\gamma$ near 1) lets the employer judge the individual. A noisy one ($\gamma$
+near 0) leaves the employer with little more than the group mean. Two applicants
+with identical signals can therefore receive different predictions if they belong
+to groups with different believed means.
+
+- **P1 (Shrinkage).** The weight placed on individual information equals its
+  reliability, and the weight on the group prior is the remainder
+  [@phelps1972; @aigner1977].
+- **P2 (Signal erosion).** Anything that makes individual signals less
+  informative, whether more noise or easier imitation, raises the weight on group
+  membership and on traits correlated with it.
+- **P3 (Differential reliability).** If a signal is less reliable for one group,
+  for example because a test was designed and validated on another, high scorers
+  from that group are rated below equally high scorers from other groups
+  [@aigner1977].
+- **P4 (Employer learning).** As employers observe performance on the job, pay
+  depends less on easily observed traits such as schooling and more on
+  productivity that was initially hard to see [@altonji2001].
+- **P5 (Self-fulfilling beliefs).** Pessimistic beliefs about a group lower its
+  members' return to investing in skills. If fewer then invest, the beliefs are
+  confirmed even when the groups started out identical [@coate1993].
+
+Figure \@ref(fig:fig-sig-shrinkage) plots the prediction rule for three values of
+the reliability weight $\gamma$ (labelled w in the figure).
+
+```{r fig-sig-shrinkage, fig.cap = "Stylised Phelps model. The employer's estimate of ability is a weighted average of the applicant's own signal and the group mean, with the weight set by the signal's reliability. As the signal becomes less informative, estimates collapse toward the group mean and strong and weak applicants look alike.", fig.height = 4}
+mu_g <- 50                                     # believed group mean ability
+s <- seq(0, 100, by = 1)                       # observed individual signal
+shrink <- bind_rows(
+  data.frame(s, w = 0.9, label = "Reliable (w = 0.9)"),
+  data.frame(s, w = 0.5, label = "Noisy (w = 0.5)"),
+  data.frame(s, w = 0.1, label = "Nearly uninformative (w = 0.1)")
+) |>
+  mutate(estimate = (1 - w) * mu_g + w * s,
+         label = factor(label, levels = unique(label)))
+ggplot(shrink, aes(s, estimate, colour = label)) +
+  geom_hline(yintercept = mu_g, linetype = "dashed", colour = ink[["secondary"]]) +
+  geom_line(linewidth = 1.1) +
+  annotate("text", x = 2, y = mu_g + 3, label = "Group mean (prior)", hjust = 0,
+           size = 3.4, colour = ink[["secondary"]]) +
+  scale_colour_manual(values = unname(pal[c("blue", "orange", "aqua")])) +
+  coord_cartesian(ylim = c(0, 100)) +
+  labs(x = "Applicant's observed signal", y = "Employer's estimate of ability",
+       colour = NULL, title = "Noisier signals give the group mean more weight",
+       caption = "Stylised: estimate = (1 - w) x group mean + w x signal. Group mean = 50.")
+```
+
+### Evidence and extensions
+
+- **Audit studies.** In a large field experiment, résumés with distinctively white
+  names received about 50 percent more callbacks than identical résumés with
+  distinctively Black names [@bertrand2004]. Audit studies show that group
+  membership affects decisions, but on their own they cannot say whether the
+  cause is tastes or beliefs.
+- **Removing information.** "Ban the box" laws stop employers from asking about
+  criminal records on job applications. Statistical discrimination predicts that
+  employers who can no longer see records will infer them from race. In a field
+  experiment in New Jersey and New York City, the callback gap between otherwise
+  similar white and Black applicants rose from 7 percent to 43 percent at
+  employers that removed the box [@agan2018]. Using the staggered adoption of
+  these laws, @doleac2020 find that they reduced employment among young Black men
+  without college degrees.
+- **Adding information.** When a large retail chain introduced a standardised job
+  test across its stores, new hires stayed longer and minority hiring did not
+  fall [@autor2008]. Better individual information did not have to come at the
+  expense of minority applicants.
+- **Dynamics.** Employers learn about workers over time [@altonji2001].
+  @bohren2019 use how discrimination evolves as evaluation histories accumulate to
+  separate belief-based from taste-based discrimination.
+
+::: {.debate}
+**Rational is not the same as accurate or fair.** Statistical discrimination is
+often called rational, but the label hides two issues. First, the group beliefs
+that decision-makers act on may be wrong: @agan2018 interpret their results as
+employers relying on exaggerated impressions of racial differences in conviction
+rates. Second, beliefs that are accurate in equilibrium may be accurate only
+because they are self-fulfilling [@coate1993]. In many jurisdictions, acting on
+protected characteristics is unlawful whatever its predictive value. @aigner1977
+add a theoretical caution: with equal group means and risk-neutral employers,
+differences in signal reliability compress pay within a group rather than
+lowering its average, so explaining average gaps requires more than noise.
+:::
+
+### Applications in business
+
+::: {.business-case}
+**When the written application stops informing.** The [cheap talk](#cheap-talk)
+case above ends where statistical discrimination begins. If written applications
+no longer separate strong from weak candidates, the reliability weight on them
+falls toward zero, and an employer who must still choose has two options. It can
+lean on priors, which in practice means proxies that a writing tool cannot fake:
+the prestige of a school or previous employer, or a referral. Or it can invest in
+screens that restore individual information, such as work samples, structured
+interviews, and skills tests. The first option disadvantages capable applicants
+without elite credentials or networks. The second costs the firm more but, as the
+job-testing evidence of @autor2008 suggests, need not trade accuracy for
+fairness. There is also a dynamic cost. When employers cannot see individual
+effort, the return to building skill falls [@coate1993], which can reduce
+investment in the very [human capital](#human-capital-theory) (Section \@ref(human-capital-theory))
+that the screens are trying to detect.
+:::
+
+### Using the theory in research
+
+::: {.research-toolkit}
+**Sample hypotheses.**
+
+- *H1.* After a writing tool becomes available, the association between
+  application text and later job performance weakens, and the weight employers
+  place on credentials and referrals rises.
+- *H2.* The callback gap between groups widens when an informative field is
+  removed from applications and narrows when a validated test is added.
+- *H3.* The wage return to easily observed credentials declines with tenure,
+  while the return to initially unobserved ability rises.
+
+**Designs.** Correspondence (audit) experiments that vary group cues and
+individual information. Policy or platform changes that add or remove
+information (ban-the-box laws, test adoption, new application features),
+analysed with difference-in-differences. Wage panels over tenure for
+employer-learning tests.
+
+**Measures.** Callback and hiring rates, predicted versus realised performance,
+the weight on group proxies in hiring models, signal reliability (test-retest
+reliability, predictive validity).
+:::
+
+::: {.pitfall}
+**Equating a group gap with statistical discrimination.** A gap in outcomes is
+consistent with tastes, with accurate beliefs, with inaccurate beliefs, and with
+differences in unobserved qualifications. Naming the mechanism requires evidence
+that separates them, such as how the gap responds when individual information is
+added or removed.
+:::
+
 ## Chapter Summary {#information-summary}
 
 ::: {.key-takeaways}
@@ -569,6 +886,12 @@ ggplot(tiers, aes(tier, prominence, group = 1)) +
   social identity. Tastes catch on and die out as signals diffuse [@Berger_2007].
 - **Countersignaling** explains why the highest types sometimes refuse to signal
   [@feltovich2002; @han2010].
+- **Cheap talk** is informative only to the extent that interests align. A
+  costless message that every type would send carries no information
+  [@crawford1982].
+- **Statistical discrimination** follows when individual signals are noisy:
+  decision-makers shrink toward group averages, so anything that erodes
+  individual signals shifts weight onto group traits [@phelps1972; @aigner1977].
 :::
 
 Table \@ref(tab:tab-sig-summary) presents the comparison of the chapter's theories.
@@ -581,7 +904,9 @@ tibble::tribble(
   "Screening", "Uninformed party", "Self-selection", "Menus reveal types", "Pricing tiers, insurance, hiring",
   "Costly signaling", "Signaler", "Handicap", "Wasteful displays are honest", "Luxury, philanthropy, commitment",
   "Identity signaling", "Consumer", "Misidentification cost", "Divergence after outgroup adoption", "Brand and fashion cycles",
-  "Countersignaling", "High types", "Other info already separates", "Top types under-signal", "Quiet luxury, understated positioning"
+  "Countersignaling", "High types", "Other info already separates", "Top types under-signal", "Quiet luxury, understated positioning",
+  "Cheap talk", "Informed party", "Interest alignment", "Messages are coarse or ignored under conflict", "Advice, guidance, application claims",
+  "Statistical discrimination", "Uninformed party", "Shrinkage to group mean", "Group traits matter more as signals weaken", "Hiring, lending, test design"
 ) |>
   book_table(caption = "Comparison of the chapter's theories.")
 ```
@@ -601,6 +926,9 @@ tibble::tribble(
    testable hypothesis.
 6. A firm announces an ESG certification. What would you need to show to argue
    that the certification is a signal rather than a correlate of firm quality?
+7. Generative AI lowers the cost of fluent, tailored writing. Use cheap talk and
+   statistical discrimination to predict how hiring practices will change, then
+   design a study that could test your prediction.
 
 ## Further Reading {#information-reading}
 
@@ -613,3 +941,7 @@ tibble::tribble(
   signaling theory.
 - @han2010: an elegant demonstration of countersignaling in luxury consumption.
 - @Berger_2016: an accessible book on social influence and identity signaling.
+- @farrell1996: a short, nontechnical introduction to cheap talk and when costless
+  words matter.
+- @fang2011: a thorough survey of statistical discrimination models and their
+  policy implications.

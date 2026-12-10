@@ -899,7 +899,7 @@ levers each mechanism implies.
 ```{r tab-fw-mechanisms}
 tibble::tribble(
   ~Mechanism, ~`Core logic`, ~`Representative theories in this book`, ~`Typical managerial levers`,
-  "Information", "Behaviour responds to what actors know and infer. Asymmetries create adverse selection, signals, and cascades", "Information asymmetry, signaling, screening, countersignaling, wisdom of the crowd, pack journalism", "Disclosure, certification, warranties, aggregation of independent judgements",
+  "Information", "Behaviour responds to what actors know and infer. Asymmetries create adverse selection, signals, and cascades", "Information asymmetry, signaling, screening, countersignaling, cheap talk, statistical discrimination, wisdom of the crowd, pack journalism", "Disclosure, certification, warranties, aggregation of independent judgements",
   "Incentives", "Actors respond to the pay-offs of their choices. Misaligned or diluted pay-offs produce shirking and overuse", "Agency theory, transaction cost economics, expectancy theory, social loafing, tragedy of the commons", "Contracts, monitoring, identifiable contributions, rules for shared resources",
   "Identity", "People act to express and protect who they are and the groups they belong to", "Social identity theory, optimal distinctiveness, identity signaling, snob effect, social magnet", "Brand communities, positioning between belonging and distinctiveness",
   "Social comparison and influence", "People calibrate beliefs and behaviour by observing others", "Social comparison, conformity, social norms, social facilitation, spiral of silence, bystander effect, groupthink", "Descriptive norms, feedback relative to peers, structured dissent",
@@ -917,7 +917,9 @@ The theories listed in the table can be found in the following sections:
 
 - **Information:** [Information asymmetry](#information-asymmetry) (Section \@ref(information-asymmetry)),
   [Signaling theory](#signaling-theory) (Section \@ref(signaling-theory)), [Screening theory](#screening-theory) (Section \@ref(screening-theory)),
-  [Countersignaling](#countersignaling) (Section \@ref(countersignaling)), [Wisdom of the crowd](#wisdom-of-the-crowd) (Section \@ref(wisdom-of-the-crowd)),
+  [Countersignaling](#countersignaling) (Section \@ref(countersignaling)),
+  [Cheap talk](#cheap-talk) (Section \@ref(cheap-talk)), [Statistical discrimination](#statistical-discrimination) (Section \@ref(statistical-discrimination)),
+  [Wisdom of the crowd](#wisdom-of-the-crowd) (Section \@ref(wisdom-of-the-crowd)),
   [Pack journalism](#pack-journalism) (Section \@ref(pack-journalism)).
 - **Incentives:** [Agency theory](#agency-theory) (Section \@ref(agency-theory)),
   [Transaction cost economics](#transaction-cost-economics) (Section \@ref(transaction-cost-economics)),
