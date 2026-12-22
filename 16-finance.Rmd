@@ -1568,6 +1568,16 @@ ggplot(sent, aes(stocks, ret, fill = regime)) +
        caption = "Stylised pattern consistent with Baker and Wurgler (2006). Values are illustrative, not estimates.")
 ```
 
+**Beliefs about wealth and real decisions.** Biased beliefs reach beyond the
+portfolio. @knupfer2026household study investors in a Ponzi scheme, whose reported
+wealth existed only on paper. Labor income fell when investors joined, consistent
+with phantom riches reducing labor supply, and fell again when the scheme collapsed,
+which the authors attribute to financial stress. Victims lost about 6% of annual
+labor income, the loss persisted, and it came to roughly twice the direct investment
+loss. The case separates two channels that usually arrive together: beliefs about
+wealth that change how much people work, and the stress that follows when those
+beliefs are corrected.
+
 **Corporate decisions.** Rational managers can exploit mispricing by timing equity
 issues [@baker2002], and managers have biases too: overconfident CEOs overinvest
 [@malmendier2005] and acquirers may overpay because of hubris [@roll1986]. Table
