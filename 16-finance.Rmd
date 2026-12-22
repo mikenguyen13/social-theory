@@ -1586,6 +1586,38 @@ tibble::tribble(
   book_table(caption = "Behavioural biases in finance: roots, consequences, and evidence.")
 ```
 
+**Underreaction and overreaction.** Prices sometimes respond too little to news and
+sometimes too much. The drift after earnings announcements is the classic case of
+underreaction [@bernard1989], and the long-run recovery of past losing stocks is the
+classic case of overreaction [@debondt1985]. Research on **narratives**, the stories that
+spread through the media, has produced both readings. @lee2026 found that stocks exposed
+to economic narratives with rising coverage went on to outperform, and that analysts'
+earnings forecasts for narrative-sensitive stocks underreacted too. @hirshleifer2025a
+found that heavy media discussion of war predicted high subsequent market returns, and
+@hirshleifer2025b found that stocks with a more positive sensitivity to war discourse
+earned lower returns.
+
+The two results are compatible. The first concerns gradual changes in the coverage of
+ordinary economic topics and compares stocks with one another. The second concerns the
+level of attention to a rare and vivid disaster, mostly for the market as a whole. The
+authors of the war studies also do not conclude that investors overreact. They note that
+a premium for disaster risk and an excessive weight on rare disasters both fit their
+evidence. Psychology offers reasons why the direction might differ by type of news.
+People attend to how striking evidence is more than to how reliable it is [@griffin1992],
+they draw too much from weak signals and too little from strong ones [@augenblick2025],
+and investors overreact more to news from categories with extreme outcomes [@kwon2026].
+Table \@ref(tab:tab-fin-reaction) lists what each account predicts.
+
+```{r tab-fin-reaction}
+tibble::tribble(
+  ~Account, ~`First response to bad news`, ~`Later return`, ~`Forecast errors`, ~`Conditions that strengthen it`,
+  "Underreaction", "Negative but too small", "Continues to fall", "Forecasts too optimistic", "Limited attention, news that arrives gradually",
+  "Overreaction", "Negative and too large", "Recovers", "Forecasts too pessimistic", "Vivid, extreme, or repeated news",
+  "Higher risk premium", "Negative", "High on average, as compensation", "No systematic error in cash flow forecasts", "News that raises risk investors care about"
+) |>
+  book_table(caption = "How underreaction, overreaction, and a risk premium differ after bad news. Overreaction and a risk premium predict the same pattern of returns, so forecast errors are needed to tell them apart.")
+```
+
 ::: {.debate}
 **Anomalies or a theory?** The strongest criticism of behavioural finance comes from
 @fama1998, who argued that the literature had produced a list of anomalies rather than
@@ -1633,10 +1665,13 @@ of @baker2002.
   earn lower risk-adjusted net returns, an effect moderated by financial literacy.
 - *H2.* Firms issue more equity and conduct fewer repurchases when sentiment for their
   industry is high, controlling for investment opportunities.
+- *H3.* Returns continue in the same direction after news that arrives gradually and
+  reverse after sudden news about extreme events, and analysts' forecast errors change
+  sign in the same way.
 
 **Measures.** Turnover, realised gains and losses (PGR and PLR), sentiment indices,
-social media attention, short interest, retail order flow, issuance and repurchase
-activity.
+social media attention, media coverage of narratives, analysts' forecast errors, short
+interest, retail order flow, issuance and repurchase activity.
 
 **Designs.** Account-level brokerage data, field experiments on information
 presentation, natural experiments from app feature rollouts, panel regressions of
